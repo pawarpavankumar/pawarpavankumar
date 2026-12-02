@@ -13,7 +13,7 @@ I enjoy working at the intersection of **materials science, computational engine
 - 🤝 **Open to:** Research and project collaborations in materials, robotics, simulation, and analytics
 
 📫 **Email:** [pawarpavanv5@gmail.com](mailto:pawarpavanv5@gmail.com)  
-💼 **LinkedIn:** Add your profile link here
+💼 **LinkedIn:** https://www.linkedin.com/in/pawar-pavan-kumar-a20953380
 
 ---
 
